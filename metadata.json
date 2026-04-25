@@ -1,0 +1,5 @@
+{
+  "name": "Telegram Downloader Bot",
+  "description": "A professional Telegram bot for downloading files from links.",
+  "requestFramePermissions": []
+}
